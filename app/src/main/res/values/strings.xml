@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">חנותא</string>
+    <string name="urlforloadig">https://chanutaplay.blogspot.com/</string>
+    <string-array name="allowurl">
+        <item>chanutaplay.blogspot.com</item>
+        <item>app.box.com</item>
+        <item>public.boxcloud.com</item>
+        <item>www.blogger.com</item>
+    </string-array>
+</resources>

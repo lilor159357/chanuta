@@ -1,0 +1,1194 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+AndroidManifest.xml
+java/com/app/chanuta/MainActivity.java
+res/layout/activity_main.xml
+res/mipmap-anydpi-v26/ic_launcher_round.xml
+res/mipmap-anydpi-v26/ic_launcher.xml
+res/raw/url
+res/url1
+res/values-night/themes.xml
+res/values/colors.xml
+res/values/ic_launcher_background.xml
+res/values/strings.xml
+res/values/themes.xml
+res/xml/backup_rules.xml
+res/xml/data_extraction_rules.xml
+res/xml/file_paths.xml
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="AndroidManifest.xml">
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.app.chanuta" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-feature android:name="android.hardware.microphone"/>
+    <uses-permission android:name="android.permission.AUDIO_CAPTURE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <permission android:name="com.app.chanuta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.app.chanuta.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:debuggable="true" android:extractNativeLibs="true" android:fullBackupContent="@xml/backup_rules" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:requestLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.AlHatora" android:usesCleartextTraffic="true">
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.app.chanuta.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="chanutaplay.blogspot.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.chanutaplay.blogspot.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:host="chanutaplay.blogspot.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:host="*.chanutaplay.blogspot.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="blogspot.us22.list-manage.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.blogspot.us22.list-manage.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:host="blogspot.us22.list-manage.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:host="*.blogspot.us22.list-manage.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="convertkit-mail2.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="*.convertkit-mail2.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:host="convertkit-mail2.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:host="*.convertkit-mail2.com"/>
+                <data android:pathPrefix="/"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.app.chanuta.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+    </application>
+    <queries>
+        <!-- Allows querying for installed packages by specific intents -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+</manifest>
+</file>
+
+<file path="java/com/app/chanuta/MainActivity.java">
+package com.app.chanuta;
+
+    import android.app.Activity;
+    import android.app.DownloadManager;
+    import android.app.NotificationChannel;
+    import android.app.NotificationManager;
+    import android.app.PendingIntent;
+    import android.content.BroadcastReceiver;
+    import android.content.Context;
+    import android.content.Intent;
+    import android.content.IntentFilter;
+    import android.content.pm.PackageInfo;
+    import android.content.pm.PackageManager;
+    import android.database.Cursor;
+    import android.graphics.Bitmap;
+    import android.graphics.BitmapFactory;
+    import android.net.Uri;
+    import android.os.Build;
+    import android.os.Bundle;
+    import android.os.Environment;
+    import android.util.Log;
+    import android.view.KeyEvent;
+    import android.view.View;
+    import android.view.WindowManager;
+    import android.webkit.URLUtil;
+    import android.webkit.WebChromeClient;
+    import android.webkit.WebResourceRequest;
+    import android.webkit.WebSettings;
+    import android.webkit.WebView;
+    import android.webkit.WebViewClient;
+    import android.widget.FrameLayout;
+    import android.widget.ImageView;
+    import android.widget.Toast;
+
+    import androidx.activity.EdgeToEdge;
+    import androidx.appcompat.app.AppCompatActivity;
+    import androidx.appcompat.app.AppCompatDelegate;
+    import androidx.core.app.NotificationCompat;
+    import androidx.core.content.FileProvider;
+    import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
+
+    import java.io.BufferedOutputStream;
+    import java.io.BufferedReader;
+    import java.io.File;
+    import java.io.FileInputStream;
+    import java.io.FileOutputStream;
+    import java.io.FileReader;
+    import java.io.IOException;
+    import java.io.InputStream;
+    import java.io.InputStreamReader;
+    import java.util.Arrays;
+    import java.util.List;
+    import java.util.zip.ZipEntry;
+    import java.util.zip.ZipInputStream;
+
+    import im.delight.android.webview.AdvancedWebView;
+
+    public class MainActivity extends AppCompatActivity {
+
+        private AdvancedWebView webView;
+        private SwipeRefreshLayout swipeRefreshLayout;
+        private ImageView imageLoading1, imageLoading2;
+        private boolean isFirstLoad = true;
+        private static final String ZIP_FILE_NAME = "chanutaplay.zip";
+        private static final String SCRIPT_FILE_NAME = "install_script.txt";
+        private static final String APK_FILE_NAME = "chanutaplay.apk";
+        private boolean isScriptExecuted = false;
+        private long downloadId;  // Store the download ID for verification
+        private boolean isDownloadInProgress = false;  // New flag to track ongoing download
+
+
+
+
+
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+
+            EdgeToEdge.enable(this);
+            AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
+            setContentView(R.layout.activity_main);
+            getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN, WindowManager.LayoutParams.FLAG_FULLSCREEN);
+
+            swipeRefreshLayout = findViewById(R.id.swipeContainer);
+            swipeRefreshLayout.setEnabled(false);
+            webView = findViewById(R.id.webView);
+            imageLoading1 = findViewById(R.id.imageLoading1);
+            imageLoading2 = findViewById(R.id.imageLoading2);
+
+            // Show loading images at the start
+            showLoadingImages();
+
+            // Set up swipe-to-refresh functionality
+            swipeRefreshLayout.setOnRefreshListener(() -> webView.reload());
+
+            webView.setWebChromeClient(new MyChrome());
+            webView.setWebViewClient(new costumwebviewclient(this) {
+                @Override
+                public void onPageFinished(WebView view, String url) {
+                    if (isFirstLoad) {
+                        hideLoadingImages();
+                        isFirstLoad = false;
+                        swipeRefreshLayout.setEnabled(true);
+                    }
+                    swipeRefreshLayout.setRefreshing(false);
+                    webView.setVisibility(View.VISIBLE);
+                }
+            });
+
+            // WebView settings
+            WebSettings settings = webView.getSettings();
+            settings.setBuiltInZoomControls(true);
+            settings.setDisplayZoomControls(false);
+            settings.setLoadWithOverviewMode(true);
+            settings.setUseWideViewPort(true);
+            settings.setJavaScriptEnabled(true);
+            settings.setDomStorageEnabled(true);
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+                settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+            }
+
+            // Load initial URL
+            Intent intent = getIntent();
+            Uri data = intent.getData();
+            if (data != null) {
+                webView.loadUrl(data.toString());
+            } else {
+                webView.loadUrl(getResources().getString(R.string.urlforloadig));
+            }
+
+            // Set up download listener
+            webView.setDownloadListener((url, userAgent, contentDisposition, mimetype, contentLength) -> {
+                if (isDownloadInProgress) {
+                    Toast.makeText(this, "ההורדה כבר בתהליך", Toast.LENGTH_SHORT).show();
+                    return;
+                }
+
+                String originalFileName = URLUtil.guessFileName(url, contentDisposition, mimetype);
+                File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                File downloadedFile = new File(downloadsDir, originalFileName);
+
+                // Define paths for ZIP and extracted folder
+                File zipFile = new File(downloadsDir, "chanutaplay.zip");
+                File extractFolder = new File(downloadsDir, "extracted");
+
+                // Delete existing ZIP file and extracted folder before proceeding
+                if (zipFile.exists() && zipFile.delete()) {
+                    Log.d("Download", "Existing ZIP file deleted.");
+                }
+                if (extractFolder.exists()) {
+                    deleteFolderRecursively(extractFolder);
+                    Log.d("Download", "Existing extracted folder deleted.");
+                }
+
+                // Create the download request with the original file name
+                DownloadManager.Request request = new DownloadManager.Request(Uri.parse(url));
+                request.setTitle(originalFileName);
+                request.setDescription("מוריד קובץ...");
+                request.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
+                request.setDestinationUri(Uri.fromFile(downloadedFile));
+
+                DownloadManager dm = (DownloadManager) getSystemService(DOWNLOAD_SERVICE);
+                downloadId = dm.enqueue(request);
+                isDownloadInProgress = true;  // Set the flag to true when download starts
+                Toast.makeText(getApplicationContext(), "מוריד...", Toast.LENGTH_SHORT).show();
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    registerReceiver(onComplete, new IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE), Context.RECEIVER_EXPORTED);
+                }else{
+                    registerReceiver(onComplete, new IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE));
+                }
+            });
+
+
+
+        }
+
+        private final BroadcastReceiver onComplete = new BroadcastReceiver() {
+            @Override
+            public void onReceive(Context context, Intent intent) {
+                long id = intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1);
+
+                if (id != downloadId) {
+                    return; // Ignore other downloads
+                }
+                // Reset the download in progress flag as the download is now complete
+                isDownloadInProgress = false;
+
+                // Define paths for ZIP and extracted folder
+                File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                File zipFile = new File(downloadsDir, "chanutaplay.zip");
+                File extractFolder = new File(downloadsDir, "extracted");
+                if (isDeviceRooted()) {
+                    String rootWarning = "Root detected: Extraction and installation may not proceed as expected due to security policies.";
+                    Log.e("RootDetection", rootWarning);
+
+                }
+                if (extractFolder.exists()) {
+                    deleteFolderRecursively(extractFolder);
+                    Log.d("Download", "Existing extracted folder deleted.");
+                }
+
+
+                Toast.makeText(getApplicationContext(), "הורדה הושלמה", Toast.LENGTH_SHORT).show();
+
+                DownloadManager dm = (DownloadManager) getSystemService(DOWNLOAD_SERVICE);
+                DownloadManager.Query query = new DownloadManager.Query();
+                query.setFilterById(downloadId);
+                Cursor cursor = dm.query(query);
+
+                if (cursor != null && cursor.moveToFirst()) {
+                    String filePath = null;
+
+                    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
+                        int columnIndex = cursor.getColumnIndex(DownloadManager.COLUMN_LOCAL_FILENAME);
+                        if (columnIndex != -1) {
+                            filePath = cursor.getString(columnIndex);
+                        }
+                    } else {
+                        int columnIndex = cursor.getColumnIndex(DownloadManager.COLUMN_LOCAL_URI);
+                        if (columnIndex != -1) {
+                            String uriString = cursor.getString(columnIndex);
+                            if (uriString != null) {
+                                Uri uri = Uri.parse(uriString);
+                                filePath = uri.getPath();
+                            }
+                        }
+                    }
+
+                    if (filePath != null) {
+                        File downloadedFile = new File(filePath);
+
+                        // Only proceed with unzip and execution if the file name matches "chanutaplay.zip"
+                        if ("chanutaplay.zip".equals(downloadedFile.getName()) && downloadedFile.exists()) {
+                            handleDownloadedZip(filePath);
+                        }
+                    }
+                    cursor.close();
+                }
+                if (zipFile.exists()) {
+                    extractApkFile(zipFile, downloadsDir);
+                } else {
+                    Log.e("DownloadComplete", "ZIP file not found after download completion.");
+                }
+
+                unregisterReceiver(this);
+            }
+        };
+
+        private boolean isDeviceRooted() {
+            String[] paths = {
+                    "/system/app/Superuser.apk", "/sbin/su", "/system/bin/su",
+                    "/system/xbin/su", "/data/local/xbin/su", "/data/local/bin/su",
+                    "/system/sd/xbin/su", "/system/bin/failsafe/su", "/data/local/su"
+            };
+            for (String path : paths) {
+                if (new File(path).exists()) {
+                    Log.d("RootCheck", "Device rooted: Found superuser file at " + path);
+                    return true;
+                }
+            }
+            Log.d("RootCheck", "Device not rooted: No superuser files detected.");
+            return false;
+        }
+
+        private void extractApkFile(File zipFile, File destinationDir) {
+            Log.d("Extract", "extractApkFile() called");
+
+            if (!destinationDir.exists() && !destinationDir.mkdirs()) {
+                Log.e("Extract", "Failed to create destination directory.");
+                Toast.makeText(this, "Failed to create directory for extraction.", Toast.LENGTH_SHORT).show();
+                return;
+            }
+
+            File apkFile = null;
+            String appName = "Default App Name"; // Default app name if app_name.txt is missing
+            File iconFile = new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "icon.png"); // Change icon destination to Downloads
+
+            try (ZipInputStream zis = new ZipInputStream(getContentResolver().openInputStream(Uri.fromFile(zipFile)))) {
+                ZipEntry zipEntry;
+                while ((zipEntry = zis.getNextEntry()) != null) {
+
+                    // Extract APK file
+                    if (zipEntry.getName().endsWith(".apk")) {
+                        apkFile = new File(destinationDir, "extracted_apk_name.apk");
+
+                        // Delete any existing file to avoid conflicts
+                        if (apkFile.exists() && !apkFile.delete()) {
+                            Log.e("Extract", "Failed to delete existing APK file.");
+                            Toast.makeText(this, "Failed to overwrite existing APK.", Toast.LENGTH_SHORT).show();
+                            return;
+                        }
+
+                        // Extract APK file
+                        try (FileOutputStream fos = new FileOutputStream(apkFile)) {
+                            byte[] buffer = new byte[1024];
+                            int length;
+                            while ((length = zis.read(buffer)) > 0) {
+                                fos.write(buffer, 0, length);
+                            }
+                        }
+                        Log.d("Extract", "APK file extracted successfully: " + apkFile.getAbsolutePath());
+                    }
+
+                    // Extract app_name.txt file and read app name
+                    else if (zipEntry.getName().endsWith("app_name.txt")) {
+                        File appNameFile = new File(destinationDir, "app_name.txt");
+
+                        // Extract app_name.txt file
+                        try (FileOutputStream fos = new FileOutputStream(appNameFile)) {
+                            byte[] buffer = new byte[1024];
+                            int length;
+                            while ((length = zis.read(buffer)) > 0) {
+                                fos.write(buffer, 0, length);
+                            }
+                        }
+
+                        // Read the app name from app_name.txt
+                        try (BufferedReader br = new BufferedReader(new FileReader(appNameFile))) {
+                            appName = br.readLine(); // Read the first line as the app name
+                            Log.d("Extract", "App name extracted: " + appName);
+                        } catch (IOException e) {
+                            Log.e("Extract", "Failed to read app_name.txt: " + e.getMessage());
+                        } finally {
+                            // Delete app_name.txt after reading if needed
+                            if (appNameFile.delete()) {
+                                Log.d("Extract", "app_name.txt deleted successfully.");
+                            } else {
+                                Log.e("Extract", "Failed to delete app_name.txt.");
+                            }
+                        }
+                    }
+
+                    // Extract icon.png file to Downloads folder
+                    else if (zipEntry.getName().endsWith("icon.png")) {
+                        // Delete existing icon file if needed
+                        if (iconFile.exists() && !iconFile.delete()) {
+                            Log.e("Extract", "Failed to delete existing icon.png.");
+                        }
+
+                        // Extract icon.png
+                        try (FileOutputStream fos = new FileOutputStream(iconFile)) {
+                            byte[] buffer = new byte[1024];
+                            int length;
+                            while ((length = zis.read(buffer)) > 0) {
+                                fos.write(buffer, 0, length);
+                            }
+                        }
+                        Log.d("Extract", "icon.png extracted successfully: " + iconFile.getAbsolutePath());
+                    }
+
+                    zis.closeEntry();
+                }
+
+                // Check if APK file was found and extracted
+                if (apkFile != null) {
+                    // Delete the ZIP file after successful extraction
+                    if (zipFile.delete()) {
+                        Log.d("Extract", "ZIP file deleted successfully after extraction.");
+                    } else {
+                        Log.e("Extract", "Failed to delete ZIP file after extraction.");
+                    }
+                    showDownloadNotification(apkFile.getAbsolutePath(), appName, iconFile); // Pass apkFile path, appName, and iconFile to notification
+                } else {
+                    Toast.makeText(this, "No APK file found in ZIP.", Toast.LENGTH_SHORT).show();
+                }
+            } catch (Exception e) {
+                Log.e("Extract", "Error extracting files: " + e.getMessage());
+                Toast.makeText(this, "Extraction failed: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+            }
+        }
+
+        private void showDownloadNotification(String apkFilePath, String appName, File iconFile) {
+            NotificationManager notificationManager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+            String channelId = "download_channel";
+
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                NotificationChannel channel = new NotificationChannel(channelId, "Download Notifications", NotificationManager.IMPORTANCE_HIGH);
+                notificationManager.createNotificationChannel(channel);
+            }
+
+            Bitmap appIcon = null;
+            if (iconFile.exists()) {
+                appIcon = BitmapFactory.decodeFile(iconFile.getAbsolutePath());
+            }
+            if (appIcon == null) {
+                appIcon = BitmapFactory.decodeResource(getResources(), R.drawable.icon); // Fallback icon
+            }
+
+            // Generate content URI with FileProvider
+            Uri apkUri = FileProvider.getUriForFile(this, getPackageName() + ".fileprovider", new File(apkFilePath));
+
+            Intent installIntent = new Intent(Intent.ACTION_VIEW);
+            installIntent.setDataAndType(apkUri, "application/vnd.android.package-archive");
+            installIntent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+
+            PendingIntent pendingIntent = PendingIntent.getActivity(this, 0, installIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+
+            NotificationCompat.Builder builder = new NotificationCompat.Builder(this, channelId)
+                    .setSmallIcon(R.drawable.ic_stat_name)
+                    .setContentTitle("הורדת " + appName + " הושלמה.")
+                    .setContentText("לחץ כאן להתקנת " + appName + ".")
+                    .setPriority(NotificationCompat.PRIORITY_HIGH)
+                    .setLargeIcon(appIcon)
+                    .setContentIntent(pendingIntent)
+                    .setAutoCancel(true);
+
+            notificationManager.notify(1, builder.build());
+
+            if (iconFile.exists()) {
+                if (iconFile.delete()) {
+                    Log.d("Notification", "icon.png deleted successfully after notification.");
+                } else {
+                    Log.e("Notification", "Failed to delete icon.png after notification.");
+                }
+            }
+        }
+
+
+        // Helper method to read app name from file and delete it after
+
+        private void handleDownloadedZip(String zipFilePath) {
+            Log.d("ZipHandler", "Starting to handle zip file at: " + zipFilePath);
+
+            try {
+                File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+                File extractFolder = new File(downloadsDir, "extracted");
+
+                // Ensure extraction folder is clean
+                if (extractFolder.exists()) {
+                    Log.d("ZipHandler", "Deleting existing extracted folder.");
+                    deleteFolderRecursively(extractFolder);
+                }
+
+                extractFolder.mkdirs();
+                Log.d("ZipHandler", "Extract folder created: " + extractFolder.getAbsolutePath());
+
+                extractZipFile(zipFilePath, extractFolder);
+
+                File scriptFile = new File(extractFolder, "chanutaplay/install_script.txt");
+                if (scriptFile.exists()) {
+                    String scriptCommands = readScriptFromFile(scriptFile);
+                    executeScript(scriptCommands);
+                } else {
+                    Log.e("ZipHandler", "Script file not found in extracted folder.");
+                }
+
+            } catch (Exception e) {
+                e.printStackTrace();
+                Log.e("ZipHandler", "Failed to handle zip file: " + e.getMessage());
+            }
+        }
+
+
+        // Helper method to delete a folder and its contents
+        private void deleteFolderRecursively(File folder) {
+            if (folder.isDirectory()) {
+                for (File child : folder.listFiles()) {
+                    deleteFolderRecursively(child);
+                }
+            }
+            folder.delete(); // Delete the file or empty directory
+        }
+
+        @Override
+        protected void onDestroy() {
+            super.onDestroy();
+            unregisterReceiver(onComplete); // Unregister the broadcast receiver
+        }
+
+
+
+        private void extractZipFile(String zipFilePath, File targetFolder) {
+            try (ZipInputStream zipInputStream = new ZipInputStream(new FileInputStream(zipFilePath))) {
+                ZipEntry zipEntry;
+                while ((zipEntry = zipInputStream.getNextEntry()) != null) {
+                    File outputFile = new File(targetFolder, zipEntry.getName());
+
+                    Log.d("ZipExtraction", "Extracting entry: " + zipEntry.getName());
+
+                    if (zipEntry.isDirectory()) {
+                        if (outputFile.mkdirs() || outputFile.isDirectory()) {
+                            Log.d("ZipExtraction", "Directory created: " + outputFile.getAbsolutePath());
+                        }
+                    } else {
+                        File parentDir = outputFile.getParentFile();
+                        if (!parentDir.exists() && parentDir.mkdirs()) {
+                            Log.d("ZipExtraction", "Parent directory created: " + parentDir.getAbsolutePath());
+                        }
+
+                        // Rename if file exists
+                        if (outputFile.exists()) {
+                            Log.d("ZipExtraction", "File already exists: " + outputFile.getAbsolutePath() + ", skipping extraction.");
+                        } else {
+                            try {
+                                copyStreamToFile(zipInputStream, outputFile);
+                                Log.d("ZipExtraction", "File extracted: " + outputFile.getAbsolutePath());
+                            } catch (Exception e) {
+                                Log.e("ZipExtraction", "Failed to write file: " + outputFile.getAbsolutePath(), e);
+                            }
+                        }
+                    }
+                    zipInputStream.closeEntry();
+                }
+            } catch (IOException e) {
+                Log.e("ZipExtraction", "Extraction failed", e);
+                Toast.makeText(this, "Extraction failed: " + e.getMessage(), Toast.LENGTH_LONG).show();
+            }
+        }
+
+
+
+        private void copyStreamToFile(InputStream inputStream, File outputFile) throws Exception {
+            int fileCounter = 1;
+            String originalFileName = outputFile.getName();
+            String fileExtension = "";
+
+            int extensionIndex = originalFileName.lastIndexOf(".");
+            if (extensionIndex > 0) {
+                fileExtension = originalFileName.substring(extensionIndex);
+                originalFileName = originalFileName.substring(0, extensionIndex);
+            }
+
+            while (outputFile.exists()) {
+                outputFile = new File(outputFile.getParent(), originalFileName + "_" + fileCounter + fileExtension);
+                fileCounter++;
+
+                // Check for a runaway counter to prevent infinite loop
+                if (fileCounter > 1000) { // Adjust threshold based on typical requirements
+                    throw new IOException("Exceeded maximum renaming attempts for " + outputFile.getAbsolutePath());
+                }
+            }
+
+            try (BufferedOutputStream outputStream = new BufferedOutputStream(new FileOutputStream(outputFile))) {
+                byte[] buffer = new byte[1024];
+                int length;
+                while ((length = inputStream.read(buffer)) != -1) {
+                    outputStream.write(buffer, 0, length);
+                }
+                outputStream.flush();
+            }
+        }
+
+
+        private String readScriptFromFile(File scriptFile) {
+            StringBuilder scriptContent = new StringBuilder();
+            if (scriptFile.exists()) {
+                try (BufferedReader br = new BufferedReader(new FileReader(scriptFile))) {
+                    String line;
+                    while ((line = br.readLine()) != null) {
+                        scriptContent.append(line).append("\n");
+                    }
+                } catch (IOException e) {
+                    e.printStackTrace();
+                    return null; // or handle the error as needed
+                }
+            } else {
+                Toast.makeText(this, "Script file not found: " + scriptFile.getAbsolutePath(), Toast.LENGTH_LONG).show();
+            }
+            return scriptContent.toString();
+        }
+
+        private void executeScript(String scriptCommands) {
+            // Check if device is rooted before attempting to execute the script
+            if (!isDeviceRooted()) {
+                Log.d("ScriptExecution", "Device not rooted. Skipping script execution.");
+
+                // Show installation notification even if the device is not rooted
+
+                return;
+            }
+
+            Toast.makeText(this, "מתקין...", Toast.LENGTH_LONG).show();
+            if (isScriptExecuted) {
+                Log.d("ScriptExecution", "Script already executed, skipping.");
+                return;
+            }
+
+            try {
+                File tempScriptFile = new File(getCacheDir(), "temp_script.sh");
+                try (FileOutputStream fos = new FileOutputStream(tempScriptFile)) {
+                    fos.write(scriptCommands.getBytes());
+                }
+
+                Process process = Runtime.getRuntime().exec(new String[]{"sh", tempScriptFile.getAbsolutePath()});
+
+                BufferedReader reader = new BufferedReader(new InputStreamReader(process.getInputStream()));
+                BufferedReader errorReader = new BufferedReader(new InputStreamReader(process.getErrorStream()));
+
+                StringBuilder output = new StringBuilder();
+                StringBuilder errors = new StringBuilder();
+                String line;
+
+                while ((line = reader.readLine()) != null) {
+                    output.append(line).append("\n");
+                }
+                while ((line = errorReader.readLine()) != null) {
+                    errors.append(line).append("\n");
+                }
+
+                int exitCode = process.waitFor();
+                if (exitCode == 0) {
+                    Toast.makeText(this, "האפליקציה הותקנה בהצלחה!", Toast.LENGTH_LONG).show();
+                    showInstallationNotification(); // Show custom notification
+                } else {
+                    Log.e("ScriptExecution", "Script failed with errors: " + errors.toString());
+                    Toast.makeText(this, "Script execution failed with exit code " + exitCode + ": " + errors.toString(), Toast.LENGTH_LONG).show();
+                }
+            } catch (Exception e) {
+                e.printStackTrace();
+                Toast.makeText(this, "Error executing script: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+            }
+        }
+
+
+        private void showInstallationNotification() {
+            NotificationManager notificationManager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+            String channelId = "installation_channel";
+
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                NotificationChannel channel = new NotificationChannel(channelId, "Installation Notifications", NotificationManager.IMPORTANCE_HIGH);
+                notificationManager.createNotificationChannel(channel);
+            }
+
+            // Set default app name and icon
+            String appName = "האפליקציה";
+            Bitmap appIcon = BitmapFactory.decodeResource(getResources(), R.drawable.icon);  // Default icon
+
+            // Paths for extracted files
+            File downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+            File appNameFile = new File(downloadsDir, "app_name.txt");
+            File iconFile = new File(downloadsDir, "icon.png");
+
+            // Read app name
+            if (appNameFile.exists()) {
+                try (BufferedReader br = new BufferedReader(new FileReader(appNameFile))) {
+                    appName = br.readLine();
+                    Log.d("Notification", "App name loaded: " + appName);
+                } catch (IOException e) {
+                    Log.e("Notification", "Failed to read app_name.txt", e);
+                } finally {
+                    if (appNameFile.delete()) {
+                        Log.d("Notification", "app_name.txt deleted successfully.");
+                    } else {
+                        Log.e("Notification", "Failed to delete app_name.txt.");
+                    }
+                }
+            } else {
+                Log.e("Notification", "app_name.txt not found.");
+            }
+
+            // Load icon from icon.png
+            if (iconFile.exists()) {
+                Log.d("Notification", "icon.png found, attempting to load.");
+                appIcon = BitmapFactory.decodeFile(iconFile.getAbsolutePath());
+
+                if (appIcon == null) {
+                    Log.e("Notification", "Failed to decode icon.png, using fallback.");
+                    appIcon = BitmapFactory.decodeResource(getResources(), R.drawable.icon);
+                } else {
+                    Log.d("Notification", "icon.png successfully loaded.");
+                }
+            } else {
+                Log.e("Notification", "icon.png not found, using fallback icon.");
+            }
+
+            PendingIntent pendingIntent = null;
+            String lastInstalledPackage = getLastInstalledOrUpdatedPackage();
+            if (lastInstalledPackage != null) {
+                Intent launchIntent = getPackageManager().getLaunchIntentForPackage(lastInstalledPackage);
+                if (launchIntent != null) {
+                    pendingIntent = PendingIntent.getActivity(this, 0, launchIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+                }
+            }
+
+            NotificationCompat.Builder builder = new NotificationCompat.Builder(this, channelId)
+                    .setSmallIcon(R.drawable.ic_stat_name)
+                    .setContentTitle("האפליקציה " + appName + " הותקנה בהצלחה!")
+                    .setContentText("לחץ כאן לפתיחת " + appName + ".")
+                    .setPriority(NotificationCompat.PRIORITY_HIGH)
+                    .setLargeIcon(appIcon)
+                    .setContentIntent(pendingIntent)
+                    .setAutoCancel(true);
+
+            notificationManager.notify(1001, builder.build());
+
+            // Delete icon.png after showing the notification
+            if (iconFile.exists()) {
+                if (iconFile.delete()) {
+                    Log.d("Notification", "icon.png deleted successfully after notification.");
+                } else {
+                    Log.e("Notification", "Failed to delete icon.png after notification.");
+                }
+            }
+        }
+
+
+
+        private String getLastInstalledOrUpdatedPackage() {
+            PackageManager packageManager = getPackageManager();
+            List<PackageInfo> packages = packageManager.getInstalledPackages(0);
+            String latestPackage = null;
+            long latestTimestamp = 0;
+
+            for (PackageInfo pkgInfo : packages) {
+                // Get the most recent timestamp, considering both installation and update times
+                long installedOrUpdatedTime = Math.max(pkgInfo.firstInstallTime, pkgInfo.lastUpdateTime);
+
+                if (installedOrUpdatedTime > latestTimestamp) {
+                    latestTimestamp = installedOrUpdatedTime;
+                    latestPackage = pkgInfo.packageName;
+                }
+            }
+
+            return latestPackage;
+        }
+
+
+
+
+
+        private void showLoadingImages() {
+            imageLoading1.setVisibility(View.VISIBLE);
+            imageLoading2.setVisibility(View.VISIBLE);
+            webView.setVisibility(View.GONE);
+        }
+
+        private void hideLoadingImages() {
+            imageLoading1.setVisibility(View.GONE);
+            imageLoading2.setVisibility(View.GONE);
+            webView.setVisibility(View.VISIBLE);
+        }
+
+        @Override
+        public boolean onKeyDown(int keyCode, KeyEvent event) {
+            if (keyCode == KeyEvent.KEYCODE_BACK && this.webView.canGoBack()) {
+                this.webView.goBack();
+                return true;
+            }
+            return super.onKeyDown(keyCode, event);
+        }
+
+        private class MyChrome extends WebChromeClient {
+            View fullscreen;
+
+            @Override
+            public void onHideCustomView() {
+                fullscreen.setVisibility(View.GONE);
+                webView.setVisibility(View.VISIBLE);
+            }
+
+            @Override
+            public void onShowCustomView(View view, CustomViewCallback callback) {
+                webView.setVisibility(View.GONE);
+                if (fullscreen != null) {
+                    ((FrameLayout) getWindow().getDecorView()).removeView(fullscreen);
+                }
+                fullscreen = view;
+                ((FrameLayout) getWindow().getDecorView()).addView(fullscreen, new FrameLayout.LayoutParams(-1, -1));
+                fullscreen.setVisibility(View.VISIBLE);
+            }
+        }
+    }
+
+    class costumwebviewclient extends WebViewClient {
+        private Activity activity;
+
+        public costumwebviewclient(Activity activity) {
+            this.activity = activity;
+        }
+
+        // API level less than 24
+        public boolean shouldOverrideUrlLoading(WebView webView, String url){
+            List<String> allowedHosts = Arrays.asList(costumwebviewclient.this.activity.getResources().getStringArray(R.array.allowurl));
+            String host = Uri.parse(url).getHost();
+            if (allowedHosts.contains(host)) {
+                return false;
+            }
+
+
+            // Reject everything else.
+            return true;
+        }
+
+        // API level >= 24
+        @Override
+        public boolean shouldOverrideUrlLoading(WebView webView, WebResourceRequest request){
+            List<String> allowedHosts = Arrays.asList(costumwebviewclient.this.activity.getResources().getStringArray(R.array.allowurl));
+            String host = Uri.parse(request.getUrl().toString()).getHost();
+            if (allowedHosts.contains(host)) {
+                return false;
+            }
+
+
+            // Reject everything else.
+            return true;
+        }
+    }
+</file>
+
+<file path="res/layout/activity_main.xml">
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.app.chanuta.MainActivity"
+    android:hardwareAccelerated="true">
+
+    <!-- SwipeRefreshLayout to enable pull-to-refresh functionality -->
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Your existing AdvancedWebView setup -->
+        <im.delight.android.webview.AdvancedWebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hardwareAccelerated="true"
+            android:visibility="visible" />
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <!-- Loading images, initially hidden -->
+    <ImageView
+        android:id="@+id/imageLoading1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="3.0dip"
+        android:layout_centerInParent="true"
+        android:layout_marginEnd="25dp"
+
+
+        android:src="@drawable/image"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/imageLoading2"
+        android:layout_width="90dp"
+        android:layout_height="54dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="160.5dp"
+        android:layout_marginEnd="160.5dp"
+        android:layout_marginBottom="40dp"
+        android:src="@drawable/cc"
+        android:visibility="gone" />
+
+</RelativeLayout>
+</file>
+
+<file path="res/mipmap-anydpi-v26/ic_launcher_round.xml">
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background"/>
+    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+</adaptive-icon>
+</file>
+
+<file path="res/mipmap-anydpi-v26/ic_launcher.xml">
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background"/>
+    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+</adaptive-icon>
+</file>
+
+<file path="res/raw/url">
+https://tehilim.co/
+</file>
+
+<file path="res/url1">
+https://tehilim.co/
+</file>
+
+<file path="res/values-night/themes.xml">
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AlHatora" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>
+</file>
+
+<file path="res/values/colors.xml">
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
+</file>
+
+<file path="res/values/ic_launcher_background.xml">
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>
+</file>
+
+<file path="res/values/strings.xml">
+<resources>
+    <string name="app_name">חנותא</string>
+    <string name="urlforloadig">https://chanutaplay.blogspot.com/</string>
+    <string-array name="allowurl">
+        <item>chanutaplay.blogspot.com</item>
+        <item>app.box.com</item>
+        <item>public.boxcloud.com</item>
+        <item>www.blogger.com</item>
+    </string-array>
+</resources>
+</file>
+
+<file path="res/values/themes.xml">
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AlHatora" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor" tools:targetApi="l">@color/white</item>
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.AlHatora" parent="Base.Theme.AlHatora" />
+</resources>
+</file>
+
+<file path="res/xml/backup_rules.xml">
+<?xml version="1.0" encoding="utf-8"?><!--
+   Sample backup rules file; uncomment and customize as necessary.
+   See https://developer.android.com/guide/topics/data/autobackup
+   for details.
+   Note: This file is ignored for devices older that API 31
+   See https://developer.android.com/about/versions/12/backup-restore
+-->
+<full-backup-content>
+    <!--
+   <include domain="sharedpref" path="."/>
+   <exclude domain="sharedpref" path="device.xml"/>
+-->
+</full-backup-content>
+</file>
+
+<file path="res/xml/data_extraction_rules.xml">
+<?xml version="1.0" encoding="utf-8"?><!--
+   Sample data extraction rules file; uncomment and customize as necessary.
+   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
+   for details.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- TODO: Use <include> and <exclude> to control what is backed up.
+        <include .../>
+        <exclude .../>
+        -->
+    </cloud-backup>
+    <!--
+    <device-transfer>
+        <include .../>
+        <exclude .../>
+    </device-transfer>
+    -->
+</data-extraction-rules>
+</file>
+
+<file path="res/xml/file_paths.xml">
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="external_files" path="." />
+</paths>
+</file>
+
+</files>
