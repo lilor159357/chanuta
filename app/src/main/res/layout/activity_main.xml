@@ -1,0 +1,50 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.app.chanuta.MainActivity"
+    android:hardwareAccelerated="true">
+
+    <!-- SwipeRefreshLayout to enable pull-to-refresh functionality -->
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Your existing AdvancedWebView setup -->
+        <im.delight.android.webview.AdvancedWebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hardwareAccelerated="true"
+            android:visibility="visible" />
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <!-- Loading images, initially hidden -->
+    <ImageView
+        android:id="@+id/imageLoading1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="3.0dip"
+        android:layout_centerInParent="true"
+        android:layout_marginEnd="25dp"
+
+
+        android:src="@drawable/image"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/imageLoading2"
+        android:layout_width="90dp"
+        android:layout_height="54dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="160.5dp"
+        android:layout_marginEnd="160.5dp"
+        android:layout_marginBottom="40dp"
+        android:src="@drawable/cc"
+        android:visibility="gone" />
+
+</RelativeLayout>
